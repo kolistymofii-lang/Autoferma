@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "farmguide",
+  "version": "1.0.0",
+  "name": "Farm Guide",
+  "description": "Гайд по постройке ферм прямо в игре. Клавиша H.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.farmguide.FarmGuideClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
